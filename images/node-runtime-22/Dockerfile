@@ -21,16 +21,7 @@ RUN apk update \
         ca-certificates \
         tini \
         tzdata \
-    && npm install -g npm@11 corepack@latest \
-    && npm install -g --prefix /tmp/patched \
-        brace-expansion@5.0.11 \
-        ip-address@10.3.1 \
-        tar@7.5.21 \
-    && for p in brace-expansion ip-address tar; do \
-         cp -R /tmp/patched/lib/node_modules/$p/. \
-               /usr/local/lib/node_modules/npm/node_modules/$p/; \
-       done \
-    && rm -rf /tmp/patched \
+    && rm -rf /usr/local/lib/node_modules/npm /usr/local/bin/npm /usr/local/bin/npx \
     && addgroup -g 10001 -S nextjs \
     && adduser  -u 10001 -S nextjs -G nextjs \
     && rm -rf /var/cache/apk/*
