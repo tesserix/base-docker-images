@@ -18,9 +18,9 @@ RUN apk update \
     && adduser  -u 10001 -S app -G app \
     && npm install -g npm@11 corepack@latest \
     && npm install -g --prefix /tmp/patched \
-        brace-expansion@5.0.11 \
-        ip-address@10.3.1 \
-        tar@7.5.21 \
+        brace-expansion@5.1.6 \
+        ip-address@10.7.7 \
+        tar@7.5.24 \
     && for p in brace-expansion ip-address tar; do \
          cp -R /tmp/patched/lib/node_modules/$p/. \
                /usr/local/lib/node_modules/npm/node_modules/$p/; \

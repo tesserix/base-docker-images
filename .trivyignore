@@ -36,3 +36,34 @@ CVE-2026-33671
 # Review trigger: a pip release vendoring setuptools >= 78.1.1.
 # Last checked: 2026-11-13 (pip 26.3).
 CVE-2025-47273
+
+# ─────────────────────────────────────────────────────────────────────
+# node-tar 7.x bundled inside npm (node-builder-22/24 only).
+#
+# Fixed only in tar 8.x, which breaks npm 11 and 12 ("tar.c(...).on is not
+# a function"). The runtime images no longer ship npm. Reachable only while
+# the build-time npm extracts registry tarballs; builders are never deployed.
+#
+# Review trigger: an npm release depending on tar >= 8.
+# Last checked: 2026-12-18 (npm 11.21.3 / 12.2.3 both ^7.5.22).
+CVE-2026-140118
+CVE-2026-140119
+CVE-2026-140229
+CVE-2026-140230
+CVE-2026-140231
+CVE-2026-140234
+CVE-2026-140235
+CVE-2026-140236
+CVE-2026-140238
+CVE-2026-140239
+CVE-2026-140240
+CVE-2026-140241
+CVE-2026-140244
+CVE-2026-140245
+CVE-2026-140246
+CVE-2026-140247
+CVE-2026-140248
+CVE-2026-140249
+CVE-2026-140250
+CVE-2026-140251
+CVE-2026-140252
