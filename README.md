@@ -21,6 +21,8 @@ reaches the registry.
 | `ghcr.io/tesserix/base-node-runtime-22`     | `node:22-alpine`                     | Next.js standalone runtime for Node 22                                  |
 | `ghcr.io/tesserix/base-node-builder-24`     | `node:24-alpine`                     | Next.js / Turborepo build stage for Node 24 (Krypton LTS)               |
 | `ghcr.io/tesserix/base-node-runtime-24`     | `node:24-alpine`                     | Next.js standalone runtime for Node 24                                  |
+| `ghcr.io/tesserix/base-node-builder-26`     | `node:26-alpine`                     | Next.js / Turborepo build stage for Node 26 (Lithium LTS)               |
+| `ghcr.io/tesserix/base-node-runtime-26`     | `node:26-alpine`                     | Next.js standalone runtime for Node 26 with tini and no npm              |
 | `ghcr.io/tesserix/base-nginx-spa`           | `nginx:1.29-alpine`                  | Static SPA serve — SPA fallback, brotli/gzip, non-root :8080            |
 | `ghcr.io/tesserix/base-python-runtime-3.13` | `python:3.13-slim`                   | Python runtime for FastAPI / worker services — tini, curl, ca-certs     |
 | `ghcr.io/tesserix/base-python-runtime-3.14` | `python:3.14-slim`                   | Same on 3.14 — the line new Python services should start from           |
@@ -220,7 +222,7 @@ gh release download v0.53.1 --repo tesserix/agent-development-kit \
 |---|---|
 | Go (static, default) | `base-distroless-static` |
 | Go (cgo / dynamic) | `base-debian-runtime` |
-| Node.js (Next.js standalone) | `base-node-runtime-22` or `base-node-runtime-24` |
+| Node.js (Next.js standalone) | `base-node-runtime-22` or `base-node-runtime-24` or `base-node-runtime-26` |
 | Static SPAs (Vite/CRA) | `base-nginx-spa` |
 | Python (FastAPI / workers) | `base-python-runtime-3.14` (`-3.13` for services not yet moved) |
 | Python (AI agents) | `base-python-adk-3.14` |
